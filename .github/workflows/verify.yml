@@ -1,0 +1,61 @@
+name: Verify navigation
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and run core tests and benchmarks
+        run: |
+          cmake -S . -B out/native -DCMAKE_BUILD_TYPE=Release
+          cmake --build out/native --parallel 2
+          ctest --test-dir out/native --output-on-failure
+          python3 -m unittest discover -s tools -v
+          python3 tools/benchmark.py --exe out/native/src/mobile_navigation/core/nav_trial --out out/evidence
+          python3 tools/report.py --output out/evidence
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-evidence
+          path: out/evidence
+  jazzy-gazebo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ros-tooling/setup-ros@v0.7
+        with:
+          required-ros-distributions: jazzy
+      - name: Install dependencies and build
+        shell: bash
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ros-jazzy-ros-gz libgl1-mesa-dri libegl-mesa0
+          source /opt/ros/jazzy/setup.bash
+          rosdep update
+          rosdep install --from-paths src --ignore-src --rosdistro jazzy -r -y
+          colcon build --base-paths src --parallel-workers 2 --cmake-args -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTING=ON
+          colcon test --base-paths src --event-handlers console_direct+
+          colcon test-result --verbose
+      - name: Check model and run three Gazebo integration trials
+        shell: bash
+        run: |
+          source /opt/ros/jazzy/setup.bash
+          source install/setup.bash
+          python3 tools/check_model.py
+          python3 tools/gazebo_benchmark.py --output out/gazebo
+      - name: Summarize Gazebo results
+        if: always()
+        run: |
+          if test -f out/gazebo/gazebo_trials.json; then
+            python3 tools/report_gazebo.py --output out/gazebo
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gazebo-evidence
+          path: |
+            out/gazebo
+            log

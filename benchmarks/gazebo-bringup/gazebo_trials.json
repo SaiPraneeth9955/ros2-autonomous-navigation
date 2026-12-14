@@ -1,0 +1,575 @@
+[
+  {
+    "trial": 0,
+    "seed": 11,
+    "verdict": "probe_failed",
+    "wall_s": 69.19572020700002,
+    "evidence_dir": "trial-0-11",
+    "probe": {
+      "expected": "reached",
+      "outcome": "proximity",
+      "validated": false,
+      "streams": {
+        "command": 4709,
+        "clock": 32514,
+        "raw_imu": 6503,
+        "imu": 6503,
+        "candidate": 1303,
+        "status": 3,
+        "grid": 1,
+        "control_timing": 6511,
+        "camera_info": 651,
+        "camera": 651,
+        "scan": 1301,
+        "encoder": 3251,
+        "truth": 3251,
+        "wheel": 3251,
+        "ekf": 3251,
+        "path": 1,
+        "waypoint": 7,
+        "joints": 3250,
+        "tf_odom_to_base_link": 1,
+        "tf_odom_to_imu_link": 1,
+        "tf_odom_to_laser_link": 1,
+        "tf_odom_to_camera_optical_frame": 1,
+        "tf_odom_to_left_wheel": 1,
+        "tf_odom_to_right_wheel": 1
+      },
+      "transforms": [
+        "base_link",
+        "camera_optical_frame",
+        "imu_link",
+        "laser_link",
+        "left_wheel",
+        "right_wheel"
+      ],
+      "sensor_frames": [
+        "camera",
+        "camera_info",
+        "imu",
+        "joints",
+        "scan"
+      ],
+      "path_size": 7,
+      "terminal_clock_s": null,
+      "zeros_after_terminal": 0,
+      "nodes": [
+        "estimator",
+        "navigation_probe",
+        "navigator",
+        "robot_state_publisher",
+        "ros_gz_bridge",
+        "watchdog"
+      ],
+      "topic_types": {
+        "/clock": [
+          "rosgraph_msgs/msg/Clock"
+        ],
+        "/cmd_vel": [
+          "geometry_msgs/msg/Twist"
+        ],
+        "/evaluation/ground_truth": [
+          "nav_msgs/msg/Odometry"
+        ],
+        "/goal_pose": [
+          "geometry_msgs/msg/PoseStamped"
+        ],
+        "/joint_states": [
+          "sensor_msgs/msg/JointState"
+        ],
+        "/navigation/cmd_candidate": [
+          "geometry_msgs/msg/TwistStamped"
+        ],
+        "/navigation/control_timing": [
+          "diagnostic_msgs/msg/DiagnosticArray"
+        ],
+        "/navigation/grid": [
+          "nav_msgs/msg/OccupancyGrid"
+        ],
+        "/navigation/path": [
+          "nav_msgs/msg/Path"
+        ],
+        "/navigation/status": [
+          "std_msgs/msg/String"
+        ],
+        "/odometry/filtered": [
+          "nav_msgs/msg/Odometry"
+        ],
+        "/odometry/wheel": [
+          "nav_msgs/msg/Odometry"
+        ],
+        "/parameter_events": [
+          "rcl_interfaces/msg/ParameterEvent"
+        ],
+        "/robot_description": [
+          "std_msgs/msg/String"
+        ],
+        "/rosout": [
+          "rcl_interfaces/msg/Log"
+        ],
+        "/sensors/camera/camera_info": [
+          "sensor_msgs/msg/CameraInfo"
+        ],
+        "/sensors/camera/image_raw": [
+          "sensor_msgs/msg/Image"
+        ],
+        "/sensors/imu": [
+          "sensor_msgs/msg/Imu"
+        ],
+        "/sensors/scan": [
+          "sensor_msgs/msg/LaserScan"
+        ],
+        "/sim/imu": [
+          "sensor_msgs/msg/Imu"
+        ],
+        "/sim/wheel": [
+          "nav_msgs/msg/Odometry"
+        ],
+        "/tf": [
+          "tf2_msgs/msg/TFMessage"
+        ],
+        "/tf_static": [
+          "tf2_msgs/msg/TFMessage"
+        ]
+      },
+      "wheel_aligned_samples": 3251,
+      "wheel_rmse_m": 0.03800007307310173,
+      "wheel_heading_rmse_rad": 4.387985639528937e-16,
+      "ekf_aligned_samples": 3251,
+      "ekf_rmse_m": 0.03800007307310173,
+      "ekf_heading_rmse_rad": 0.0,
+      "truth_traveled_m": 0.50221677084907,
+      "truth_final_goal_error_m": 6.799317729360429,
+      "observed_scan_to_zero_sim_s": 0.039999999999999813,
+      "control_candidate_median_period_wall_ms": 50.01801449998311,
+      "control_candidate_p95_period_wall_ms": 50.84751130010545,
+      "control_candidate_median_period_sim_ms": 50.00000000000027,
+      "control_candidate_p95_period_sim_ms": 51.9999999999996,
+      "control_timing": {
+        "timer_lateness_ms": {
+          "count": 1303,
+          "median": 0.09869,
+          "p95": 0.14170249999999998
+        },
+        "control_work_ms": {
+          "count": 1303,
+          "median": 0.084603,
+          "p95": 0.11862279999999989
+        },
+        "deadline_missed": {
+          "count": 1303,
+          "median": 0.0,
+          "p95": 0.0,
+          "misses": 0
+        },
+        "state_age_sim_ms": {
+          "count": 1301,
+          "median": 10.0,
+          "p95": 20.0
+        },
+        "scan_age_sim_ms": {
+          "count": 1301,
+          "median": 40.0,
+          "p95": 40.0
+        }
+      },
+      "sensor_cadence_sim_hz": {
+        "raw_imu": 100.00000000000213,
+        "imu": 100.00000000000213,
+        "camera": 9.999999999999858,
+        "scan": 19.999999999999982,
+        "encoder": 50.000000000001066,
+        "ekf": 50.000000000001066
+      },
+      "raw_imu_max_stamp_gap_s": 0.010000000000005116,
+      "imu_max_stamp_gap_s": 0.010000000000005116,
+      "camera_max_stamp_gap_s": 0.10000000000000853,
+      "scan_max_stamp_gap_s": 0.05000000000001137,
+      "encoder_max_stamp_gap_s": 0.020000000000010232,
+      "ekf_max_stamp_gap_s": 0.020000000000010232,
+      "wall_s": 68.32844571399983
+    }
+  },
+  {
+    "trial": 5,
+    "seed": 11,
+    "verdict": "validated",
+    "wall_s": 4.173882167999864,
+    "evidence_dir": "trial-5-11",
+    "probe": {
+      "expected": "blocked",
+      "outcome": "blocked",
+      "validated": true,
+      "streams": {
+        "command": 172,
+        "clock": 294,
+        "candidate": 15,
+        "grid": 1,
+        "control_timing": 71,
+        "status": 2,
+        "raw_imu": 59,
+        "raw_imu_attitude": 59,
+        "imu": 59,
+        "camera_info": 6,
+        "camera": 6,
+        "scan": 12,
+        "truth": 29,
+        "wheel": 29,
+        "ekf": 29,
+        "encoder": 29,
+        "joints": 28,
+        "path": 1,
+        "tf_odom_to_base_link": 1,
+        "tf_odom_to_imu_link": 1,
+        "tf_odom_to_laser_link": 1,
+        "tf_odom_to_camera_optical_frame": 1,
+        "tf_odom_to_left_wheel": 1,
+        "tf_odom_to_right_wheel": 1
+      },
+      "transforms": [
+        "base_link",
+        "camera_optical_frame",
+        "imu_link",
+        "laser_link",
+        "left_wheel",
+        "right_wheel"
+      ],
+      "sensor_frames": [
+        "camera",
+        "camera_info",
+        "imu",
+        "joints",
+        "scan"
+      ],
+      "path_size": 0,
+      "terminal_clock_s": 0.05,
+      "zeros_after_terminal": 46,
+      "nodes": [
+        "estimator",
+        "navigation_probe",
+        "navigator",
+        "robot_state_publisher",
+        "ros_gz_bridge",
+        "watchdog"
+      ],
+      "topic_types": {
+        "/clock": [
+          "rosgraph_msgs/msg/Clock"
+        ],
+        "/cmd_vel": [
+          "geometry_msgs/msg/Twist"
+        ],
+        "/evaluation/ground_truth": [
+          "nav_msgs/msg/Odometry"
+        ],
+        "/goal_pose": [
+          "geometry_msgs/msg/PoseStamped"
+        ],
+        "/joint_states": [
+          "sensor_msgs/msg/JointState"
+        ],
+        "/navigation/cmd_candidate": [
+          "geometry_msgs/msg/TwistStamped"
+        ],
+        "/navigation/control_timing": [
+          "diagnostic_msgs/msg/DiagnosticArray"
+        ],
+        "/navigation/grid": [
+          "nav_msgs/msg/OccupancyGrid"
+        ],
+        "/navigation/path": [
+          "nav_msgs/msg/Path"
+        ],
+        "/navigation/status": [
+          "std_msgs/msg/String"
+        ],
+        "/odometry/filtered": [
+          "nav_msgs/msg/Odometry"
+        ],
+        "/odometry/wheel": [
+          "nav_msgs/msg/Odometry"
+        ],
+        "/parameter_events": [
+          "rcl_interfaces/msg/ParameterEvent"
+        ],
+        "/robot_description": [
+          "std_msgs/msg/String"
+        ],
+        "/rosout": [
+          "rcl_interfaces/msg/Log"
+        ],
+        "/sensors/camera/camera_info": [
+          "sensor_msgs/msg/CameraInfo"
+        ],
+        "/sensors/camera/image_raw": [
+          "sensor_msgs/msg/Image"
+        ],
+        "/sensors/imu": [
+          "sensor_msgs/msg/Imu"
+        ],
+        "/sensors/scan": [
+          "sensor_msgs/msg/LaserScan"
+        ],
+        "/sim/imu": [
+          "sensor_msgs/msg/Imu"
+        ],
+        "/sim/wheel": [
+          "nav_msgs/msg/Odometry"
+        ],
+        "/tf": [
+          "tf2_msgs/msg/TFMessage"
+        ],
+        "/tf_static": [
+          "tf2_msgs/msg/TFMessage"
+        ]
+      },
+      "wheel_aligned_samples": 29,
+      "wheel_rmse_m": 1.0994333792485699e-08,
+      "wheel_heading_rmse_rad": 0.0,
+      "ekf_aligned_samples": 29,
+      "ekf_rmse_m": 1.0994333792485699e-08,
+      "ekf_heading_rmse_rad": 0.0,
+      "truth_traveled_m": 1.4135046244589944e-08,
+      "truth_final_goal_error_m": 7.271863573027579,
+      "control_candidate_median_period_wall_ms": 50.23202899997159,
+      "control_candidate_p95_period_wall_ms": 205.27043554999398,
+      "control_candidate_median_period_sim_ms": 49.999999999999986,
+      "control_candidate_p95_period_sim_ms": 50.00000000000004,
+      "control_timing": {
+        "timer_lateness_ms": {
+          "count": 15,
+          "median": 0.091921,
+          "p95": 0.1396073
+        },
+        "control_work_ms": {
+          "count": 15,
+          "median": 0.08814,
+          "p95": 0.26507129999999984
+        },
+        "deadline_missed": {
+          "count": 15,
+          "median": 0.0,
+          "p95": 0.0,
+          "misses": 0
+        },
+        "state_age_sim_ms": {
+          "count": 13,
+          "median": 10.0,
+          "p95": 20.0
+        },
+        "scan_age_sim_ms": {
+          "count": 13,
+          "median": 20.0,
+          "p95": 98.8
+        }
+      },
+      "sensor_cadence_sim_hz": {
+        "raw_imu": 99.99999999999991,
+        "imu": 99.99999999999991,
+        "camera": 10.000000000000002,
+        "scan": 20.000000000000004,
+        "encoder": 49.99999999999997,
+        "ekf": 49.99999999999997
+      },
+      "raw_imu_max_stamp_gap_s": 0.010000000000000009,
+      "imu_max_stamp_gap_s": 0.010000000000000009,
+      "camera_max_stamp_gap_s": 0.10000000000000003,
+      "scan_max_stamp_gap_s": 0.050000000000000044,
+      "encoder_max_stamp_gap_s": 0.020000000000000018,
+      "ekf_max_stamp_gap_s": 0.020000000000000018,
+      "wall_s": 3.218502097999817
+    }
+  },
+  {
+    "trial": 6,
+    "seed": 11,
+    "verdict": "validated",
+    "wall_s": 7.527633648999881,
+    "evidence_dir": "trial-6-11",
+    "probe": {
+      "expected": "proximity",
+      "outcome": "proximity",
+      "validated": true,
+      "streams": {
+        "command": 391,
+        "clock": 1889,
+        "candidate": 78,
+        "status": 5,
+        "grid": 1,
+        "control_timing": 386,
+        "raw_imu": 378,
+        "raw_imu_attitude": 378,
+        "imu": 378,
+        "camera_info": 38,
+        "camera": 38,
+        "scan": 76,
+        "truth": 188,
+        "wheel": 188,
+        "ekf": 188,
+        "encoder": 188,
+        "joints": 187,
+        "path": 1,
+        "waypoint": 2,
+        "tf_odom_to_base_link": 1,
+        "tf_odom_to_imu_link": 1,
+        "tf_odom_to_laser_link": 1,
+        "tf_odom_to_camera_optical_frame": 1,
+        "tf_odom_to_left_wheel": 1,
+        "tf_odom_to_right_wheel": 1
+      },
+      "transforms": [
+        "base_link",
+        "camera_optical_frame",
+        "imu_link",
+        "laser_link",
+        "left_wheel",
+        "right_wheel"
+      ],
+      "sensor_frames": [
+        "camera",
+        "camera_info",
+        "imu",
+        "joints",
+        "scan"
+      ],
+      "path_size": 2,
+      "terminal_clock_s": 3.088,
+      "zeros_after_terminal": 47,
+      "nodes": [
+        "estimator",
+        "navigation_probe",
+        "navigator",
+        "robot_state_publisher",
+        "ros_gz_bridge",
+        "watchdog"
+      ],
+      "topic_types": {
+        "/clock": [
+          "rosgraph_msgs/msg/Clock"
+        ],
+        "/cmd_vel": [
+          "geometry_msgs/msg/Twist"
+        ],
+        "/evaluation/ground_truth": [
+          "nav_msgs/msg/Odometry"
+        ],
+        "/goal_pose": [
+          "geometry_msgs/msg/PoseStamped"
+        ],
+        "/joint_states": [
+          "sensor_msgs/msg/JointState"
+        ],
+        "/navigation/cmd_candidate": [
+          "geometry_msgs/msg/TwistStamped"
+        ],
+        "/navigation/control_timing": [
+          "diagnostic_msgs/msg/DiagnosticArray"
+        ],
+        "/navigation/grid": [
+          "nav_msgs/msg/OccupancyGrid"
+        ],
+        "/navigation/path": [
+          "nav_msgs/msg/Path"
+        ],
+        "/navigation/status": [
+          "std_msgs/msg/String"
+        ],
+        "/odometry/filtered": [
+          "nav_msgs/msg/Odometry"
+        ],
+        "/odometry/wheel": [
+          "nav_msgs/msg/Odometry"
+        ],
+        "/parameter_events": [
+          "rcl_interfaces/msg/ParameterEvent"
+        ],
+        "/robot_description": [
+          "std_msgs/msg/String"
+        ],
+        "/rosout": [
+          "rcl_interfaces/msg/Log"
+        ],
+        "/sensors/camera/camera_info": [
+          "sensor_msgs/msg/CameraInfo"
+        ],
+        "/sensors/camera/image_raw": [
+          "sensor_msgs/msg/Image"
+        ],
+        "/sensors/imu": [
+          "sensor_msgs/msg/Imu"
+        ],
+        "/sensors/scan": [
+          "sensor_msgs/msg/LaserScan"
+        ],
+        "/sim/imu": [
+          "sensor_msgs/msg/Imu"
+        ],
+        "/sim/wheel": [
+          "nav_msgs/msg/Odometry"
+        ],
+        "/tf": [
+          "tf2_msgs/msg/TFMessage"
+        ],
+        "/tf_static": [
+          "tf2_msgs/msg/TFMessage"
+        ]
+      },
+      "wheel_aligned_samples": 188,
+      "wheel_rmse_m": 0.013338781534281394,
+      "wheel_heading_rmse_rad": 9.624355320425208e-16,
+      "ekf_aligned_samples": 188,
+      "ekf_rmse_m": 0.013338781534281394,
+      "ekf_heading_rmse_rad": 0.0,
+      "truth_traveled_m": 1.1472935754469042,
+      "truth_final_goal_error_m": 4.861605482901034,
+      "observed_scan_to_zero_sim_s": 0.038000000000000256,
+      "control_candidate_median_period_wall_ms": 49.994432999938,
+      "control_candidate_p95_period_wall_ms": 51.40886880008111,
+      "control_candidate_median_period_sim_ms": 49.999999999999986,
+      "control_candidate_p95_period_sim_ms": 50.00000000000027,
+      "control_timing": {
+        "timer_lateness_ms": {
+          "count": 78,
+          "median": 0.11204700000000001,
+          "p95": 0.14285854999999997
+        },
+        "control_work_ms": {
+          "count": 78,
+          "median": 0.091933,
+          "p95": 0.14129949999999994
+        },
+        "deadline_missed": {
+          "count": 78,
+          "median": 0.0,
+          "p95": 0.0,
+          "misses": 0
+        },
+        "state_age_sim_ms": {
+          "count": 76,
+          "median": 10.0,
+          "p95": 16.0
+        },
+        "scan_age_sim_ms": {
+          "count": 76,
+          "median": 36.0,
+          "p95": 40.0
+        }
+      },
+      "sensor_cadence_sim_hz": {
+        "raw_imu": 99.99999999999991,
+        "imu": 99.99999999999991,
+        "camera": 9.999999999999991,
+        "scan": 20.000000000000004,
+        "encoder": 49.99999999999996,
+        "ekf": 49.99999999999996
+      },
+      "raw_imu_max_stamp_gap_s": 0.010000000000000231,
+      "imu_max_stamp_gap_s": 0.010000000000000231,
+      "camera_max_stamp_gap_s": 0.10000000000000009,
+      "scan_max_stamp_gap_s": 0.050000000000000266,
+      "encoder_max_stamp_gap_s": 0.020000000000000462,
+      "ekf_max_stamp_gap_s": 0.020000000000000462,
+      "wall_s": 6.351103985000009
+    }
+  }
+]

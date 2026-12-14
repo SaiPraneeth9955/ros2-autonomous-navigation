@@ -1,0 +1,11 @@
+Trial 0: reached, 1194 truth samples, 2 RMSE values verified
+  final Gazebo pose x,y=(6.870825711311188, 4.848050582665734); final LiDAR range 1.093 m
+Trial 5: blocked, 38 truth samples, 2 RMSE values verified
+Trial 6: proximity, 310 truth samples, 2 RMSE values verified
+  final Gazebo pose x,y=(2.0010275048124275, 2.9); final LiDAR range 0.448 m
+Trial 1: reached, 2081 truth samples, 2 RMSE values verified
+Trial 2: reached, 1423 truth samples, 2 RMSE values verified
+Trial 3: reached, 1250 truth samples, 2 RMSE values verified
+Trial 4: proximity, 3255 truth samples, 2 RMSE values verified
+  final Gazebo pose x,y=(5.820262215985431, 3.498550933748552); final LiDAR range 0.450 m
+Verified seven retained physics runs and recomputed fourteen truth-aligned position RMSE values.

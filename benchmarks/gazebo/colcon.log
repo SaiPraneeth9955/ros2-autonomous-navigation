@@ -1,0 +1,102 @@
+[  9%] Built target nav_core
+[ 45%] Built target nav_core_tests
+[ 45%] Built target nav_trial
+[ 81%] Built target navigator
+[ 81%] Built target watchdog
+[100%] Built target estimator
+[100%] Built target ament_cmake_python_copy_nav_experiments
+running egg_info
+writing nav_experiments.egg-info/PKG-INFO
+writing dependency_links to nav_experiments.egg-info/dependency_links.txt
+writing top-level names to nav_experiments.egg-info/top_level.txt
+reading manifest file 'nav_experiments.egg-info/SOURCES.txt'
+writing manifest file 'nav_experiments.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_nav_experiments_egg
+-- Install configuration: "Release"
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/environment/pythonpath.sh
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/environment/pythonpath.dsv
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/lib/python3.12/site-packages/nav_experiments-0.1.0-py3.12.egg-info
+-- Installing: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/lib/python3.12/site-packages/nav_experiments-0.1.0-py3.12.egg-info/SOURCES.txt
+-- Installing: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/lib/python3.12/site-packages/nav_experiments-0.1.0-py3.12.egg-info/dependency_links.txt
+-- Installing: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/lib/python3.12/site-packages/nav_experiments-0.1.0-py3.12.egg-info/top_level.txt
+-- Installing: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/lib/python3.12/site-packages/nav_experiments-0.1.0-py3.12.egg-info/PKG-INFO
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/lib/python3.12/site-packages/nav_experiments
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/lib/python3.12/site-packages/nav_experiments/metrics.py
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/lib/python3.12/site-packages/nav_experiments/scenarios.py
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/lib/python3.12/site-packages/nav_experiments/world.py
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/lib/python3.12/site-packages/nav_experiments/__init__.py
+Listing '~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/lib/python3.12/site-packages/nav_experiments'...
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/lib/mobile_navigation/estimator
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/lib/mobile_navigation/navigator
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/lib/mobile_navigation/watchdog
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/lib/mobile_navigation/nav_trial
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/launch
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/launch/navigation.launch.py
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/launch/__pycache__
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/launch/__pycache__/navigation.launch.cpython-312.pyc
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/launch/__pycache__/navigation.launch.cpython-314.pyc
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/config
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/config/bridge.yaml
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/config/matrix.json
+-- Installing: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/config/navigation.rviz
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/config/navigation.yaml
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/description
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/description/robot.urdf.xacro
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/ament_index/resource_index/package_run_dependencies/mobile_navigation
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/ament_index/resource_index/parent_prefix_path/mobile_navigation
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/environment/ament_prefix_path.sh
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/environment/ament_prefix_path.dsv
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/environment/path.sh
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/environment/path.dsv
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/local_setup.bash
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/local_setup.sh
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/local_setup.zsh
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/local_setup.dsv
+-- Installing: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/package.dsv
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/ament_index/resource_index/packages/mobile_navigation
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/cmake/mobile_navigationConfig.cmake
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/cmake/mobile_navigationConfig-version.cmake
+-- Up-to-date: ~/.cache/ros2-autonomous-navigation/jazzy/install/mobile_navigation/share/mobile_navigation/package.xml
+UpdateCTestConfiguration  from :~/.cache/ros2-autonomous-navigation/jazzy/build/mobile_navigation/CTestConfiguration.ini
+Parse Config file:~/.cache/ros2-autonomous-navigation/jazzy/build/mobile_navigation/CTestConfiguration.ini
+   Site: <local host>
+   Build name: (empty)
+ Add coverage exclude regular expressions.
+Create new tag: 20261213-1556 - Experimental
+UpdateCTestConfiguration  from :~/.cache/ros2-autonomous-navigation/jazzy/build/mobile_navigation/CTestConfiguration.ini
+Parse Config file:~/.cache/ros2-autonomous-navigation/jazzy/build/mobile_navigation/CTestConfiguration.ini
+Test project ~/.cache/ros2-autonomous-navigation/jazzy/build/mobile_navigation
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: nav_core_tests
+
+1: Test command: ~/.cache/ros2-autonomous-navigation/jazzy/build/mobile_navigation/core/nav_core_tests
+1: Working Directory: ~/.cache/ros2-autonomous-navigation/jazzy/build/mobile_navigation/core
+1: Test timeout computed to be: 10000000
+1: PASS straight
+1: PASS rotation
+1: PASS circular
+1: PASS stationary
+1: PASS reverse and wheel round-trip
+1: PASS wrap and local coordinates
+1: PASS invalid kinematics
+1: PASS EKF motion and heading correction across wrap
+1: PASS EKF invalid, stale, duplicate and outlier input
+1: PASS EKF covariance PSD and dropout recovery
+1: PASS A* empty, deterministic and optimal against Dijkstra
+1: PASS A* obstacle and narrow passage
+1: PASS A* blocked, out of bounds and no corner cutting
+1: PASS controller acceleration, saturation and turning
+1: PASS command watchdog validation and dual-clock timeout
+1: PASS controller fail-closed, resume and goal stop
+1: 16/16 cases passed
+1/1 Test #1: nav_core_tests ...................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =   0.00 sec

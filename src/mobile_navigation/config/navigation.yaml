@@ -1,0 +1,22 @@
+estimator:
+  ros__parameters:
+    wheel_linear_sigma: 0.04
+    wheel_angular_sigma: 0.12
+navigator:
+  ros__parameters:
+    max_v: 0.45
+    max_w: 1.4
+    distance_gain: 1.2
+    heading_gain: 2.4
+    tolerance: 0.09
+    linear_accel: 0.65
+    angular_accel: 3.0
+    state_timeout: 0.25
+    scan_timeout: 0.35
+    stop_distance: 0.48
+    control_period_ms: 50
+watchdog:
+  ros__parameters:
+    command_timeout: 0.28
+    max_v: 0.45
+    max_w: 1.4

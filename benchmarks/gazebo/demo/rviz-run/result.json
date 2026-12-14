@@ -1,0 +1,192 @@
+{
+  "expected": "reached",
+  "outcome": "reached",
+  "validated": true,
+  "streams": {
+    "command": 3028,
+    "raw_imu": 4156,
+    "raw_imu_attitude": 4156,
+    "imu": 4156,
+    "clock": 20779,
+    "grid": 1,
+    "candidate": 833,
+    "control_timing": 4161,
+    "status": 3,
+    "camera_info": 416,
+    "camera": 416,
+    "scan": 832,
+    "truth": 2077,
+    "encoder": 2077,
+    "wheel": 2077,
+    "ekf": 2077,
+    "joints": 2076,
+    "path": 1,
+    "waypoint": 13,
+    "tf_odom_to_base_link": 1,
+    "tf_odom_to_imu_link": 1,
+    "tf_odom_to_laser_link": 1,
+    "tf_odom_to_camera_optical_frame": 1,
+    "tf_odom_to_left_wheel": 1,
+    "tf_odom_to_right_wheel": 1
+  },
+  "transforms": [
+    "base_link",
+    "camera_optical_frame",
+    "imu_link",
+    "laser_link",
+    "left_wheel",
+    "right_wheel"
+  ],
+  "sensor_frames": [
+    "camera",
+    "camera_info",
+    "imu",
+    "joints",
+    "scan"
+  ],
+  "path_size": 13,
+  "terminal_clock_s": 40.894,
+  "zeros_after_terminal": 46,
+  "nodes": [
+    "estimator",
+    "navigation_probe",
+    "navigator",
+    "robot_state_publisher",
+    "ros_gz_bridge",
+    "rviz",
+    "transform_listener_impl_627124ab9c70",
+    "watchdog"
+  ],
+  "topic_types": {
+    "/clock": [
+      "rosgraph_msgs/msg/Clock"
+    ],
+    "/cmd_vel": [
+      "geometry_msgs/msg/Twist"
+    ],
+    "/evaluation/ground_truth": [
+      "nav_msgs/msg/Odometry"
+    ],
+    "/goal_pose": [
+      "geometry_msgs/msg/PoseStamped"
+    ],
+    "/joint_states": [
+      "sensor_msgs/msg/JointState"
+    ],
+    "/navigation/cmd_candidate": [
+      "geometry_msgs/msg/TwistStamped"
+    ],
+    "/navigation/control_timing": [
+      "diagnostic_msgs/msg/DiagnosticArray"
+    ],
+    "/navigation/grid": [
+      "nav_msgs/msg/OccupancyGrid"
+    ],
+    "/navigation/occupied_cells": [
+      "visualization_msgs/msg/Marker"
+    ],
+    "/navigation/occupied_cells_array": [
+      "visualization_msgs/msg/MarkerArray"
+    ],
+    "/navigation/path": [
+      "nav_msgs/msg/Path"
+    ],
+    "/navigation/status": [
+      "std_msgs/msg/String"
+    ],
+    "/odometry/filtered": [
+      "nav_msgs/msg/Odometry"
+    ],
+    "/odometry/wheel": [
+      "nav_msgs/msg/Odometry"
+    ],
+    "/parameter_events": [
+      "rcl_interfaces/msg/ParameterEvent"
+    ],
+    "/robot_description": [
+      "std_msgs/msg/String"
+    ],
+    "/rosout": [
+      "rcl_interfaces/msg/Log"
+    ],
+    "/sensors/camera/camera_info": [
+      "sensor_msgs/msg/CameraInfo"
+    ],
+    "/sensors/camera/image_raw": [
+      "sensor_msgs/msg/Image"
+    ],
+    "/sensors/imu": [
+      "sensor_msgs/msg/Imu"
+    ],
+    "/sensors/scan": [
+      "sensor_msgs/msg/LaserScan"
+    ],
+    "/sim/imu": [
+      "sensor_msgs/msg/Imu"
+    ],
+    "/sim/wheel": [
+      "nav_msgs/msg/Odometry"
+    ],
+    "/tf": [
+      "tf2_msgs/msg/TFMessage"
+    ],
+    "/tf_static": [
+      "tf2_msgs/msg/TFMessage"
+    ]
+  },
+  "wheel_aligned_samples": 2077,
+  "wheel_rmse_m": 0.6813569665762437,
+  "wheel_heading_rmse_rad": 0.1210906155169728,
+  "ekf_aligned_samples": 2077,
+  "ekf_rmse_m": 0.018805568337518307,
+  "ekf_heading_rmse_rad": 0.0037348708961938587,
+  "truth_traveled_m": 12.73677756244492,
+  "truth_final_goal_error_m": 0.07076398381584004,
+  "control_candidate_median_period_wall_ms": 50.00483250000798,
+  "control_candidate_p95_period_wall_ms": 50.18421595000717,
+  "control_candidate_median_period_sim_ms": 50.00000000000071,
+  "control_candidate_p95_period_sim_ms": 50.00000000000426,
+  "control_timing": {
+    "timer_lateness_ms": {
+      "count": 833,
+      "median": 0.08197,
+      "p95": 0.11273319999999999
+    },
+    "control_work_ms": {
+      "count": 833,
+      "median": 0.085233,
+      "p95": 0.11293439999999999
+    },
+    "deadline_missed": {
+      "count": 833,
+      "median": 0.0,
+      "p95": 0.0,
+      "misses": 0
+    },
+    "state_age_sim_ms": {
+      "count": 831,
+      "median": 4.0,
+      "p95": 14.0
+    },
+    "scan_age_sim_ms": {
+      "count": 831,
+      "median": 44.0,
+      "p95": 44.0
+    }
+  },
+  "sensor_cadence_sim_hz": {
+    "raw_imu": 100.00000000000213,
+    "imu": 100.00000000000213,
+    "camera": 9.999999999999991,
+    "scan": 19.999999999999716,
+    "encoder": 50.000000000001066,
+    "ekf": 50.000000000001066
+  },
+  "raw_imu_max_stamp_gap_s": 0.010000000000005116,
+  "imu_max_stamp_gap_s": 0.010000000000005116,
+  "camera_max_stamp_gap_s": 0.10000000000000142,
+  "scan_max_stamp_gap_s": 0.05000000000000426,
+  "encoder_max_stamp_gap_s": 0.020000000000003126,
+  "ekf_max_stamp_gap_s": 0.020000000000003126,
+  "wall_s": 44.04703736600001
+}

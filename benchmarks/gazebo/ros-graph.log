@@ -1,0 +1,25 @@
+Unknown topic '/sensors/scan'
+Unknown topic '/navigation/path'
+Unknown topic '/navigation/cmd_candidate'
+[INFO] [1797176190.545465705] [tf2_echo]: Waiting for transform odom ->  base_link: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+At time 19.780000000
+- Translation: [4.296, 3.168, 0.000]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, -0.697, 0.717]
+- Rotation: in RPY (radian) [0.000, 0.000, -1.543]
+- Rotation: in RPY (degree) [0.000, 0.000, -88.422]
+- Matrix:
+  0.028  1.000  0.000  4.296
+ -1.000  0.028 -0.000  3.168
+ -0.000  0.000  1.000  0.000
+  0.000  0.000  0.000  1.000
+At time 20.780000000
+- Translation: [4.300, 2.718, 0.000]
+- Rotation: in Quaternion (xyzw) [0.000, 0.000, -0.706, 0.708]
+- Rotation: in RPY (radian) [0.000, 0.000, -1.569]
+- Rotation: in RPY (degree) [0.000, 0.000, -89.900]
+- Matrix:
+  0.002  1.000  0.000  4.300
+ -1.000  0.002 -0.000  2.718
+ -0.000  0.000  1.000  0.000
+  0.000  0.000  0.000  1.000
+[INFO] [1797176194.326706181] [rclcpp]: signal_handler(SIGINT/SIGTERM)

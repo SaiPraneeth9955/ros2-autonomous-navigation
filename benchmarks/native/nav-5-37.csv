@@ -1,0 +1,2 @@
+t,truth_x,truth_y,truth_yaw,wheel_x,wheel_y,wheel_yaw,ekf_x,ekf_y,ekf_yaw,imu,range,v,w,state,collision,tracking_error,estimator_us,controller_us
+0.0,0.9,1.1,0.0,0.9,1.1,0.0,0.9,1.1,0.0,1.0,2.38209096092,0.0,0.0,blocked,0.0,-1.0,0.5,0.1

@@ -1,0 +1,11 @@
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+6.18.58.1-microsoft-standard-WSL2
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+Python 3.12.3
+cmake version 3.28.3
+8.15.0
+libeigen3-dev	3.4.0-4build0.1
+ros-jazzy-ros-base	0.11.0-1noble.20261105.164630
+ros-jazzy-ros-gz	1.0.25-1noble.20261105.155008
+ros-jazzy-ros-gz-bridge	1.0.25-1noble.20261105.093704
+ros-jazzy-rviz2	14.1.24-1noble.20261105.153247
