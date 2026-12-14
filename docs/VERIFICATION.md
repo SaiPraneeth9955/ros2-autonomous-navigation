@@ -1,6 +1,6 @@
 # Verification and engineering audit
 
-**Project 1 complete as of 13 December 2026.** The Jazzy workspace builds and runs the hardware-independent navigation pipeline in Gazebo Harmonic on Ubuntu 24.04.5 WSL2. Core tests pass, the seven-case physics matrix is documented, and the live RViz rendering was captured. The Git repository is initialized locally. A first commit and public publication are pending.
+**Project 1 complete as of 13 December 2026.** The Jazzy workspace builds and runs the hardware-independent navigation pipeline in Gazebo Harmonic on Ubuntu 24.04.5 WSL2. Core tests pass, the seven-case physics matrix is documented, and the live RViz rendering was captured. The public repository includes the source and recorded evidence.
 
 ## Environment and commands
 
@@ -24,7 +24,7 @@ The original native environment was Windows 11 x64, build 26300, with an AMD64 p
 | RViz rendering | Headless Gazebo with `rviz:=true` and a software-rendered Xvfb display | Inflated grid, path, robot and LiDAR visible. The post-visualization-change indoor mission also passed its live probe. [Capture](../benchmarks/gazebo/demo/rviz.png) · [Retest outcome](../benchmarks/gazebo/demo/rviz-run/result.json) |
 | ROS graph | Timed topic inspection, TF2 echo, and the per-trial probe | RGB/intrinsics, IMU, LiDAR, encoder and EKF telemetry verified. Six TF chains resolved. Live DDS endpoint profiles recorded. [QoS](../benchmarks/gazebo/qos.log) · [TF2 echo](../benchmarks/gazebo/ros-graph.log) |
 | Watchdog | `python3 tools/check_watchdog_ros.py <output-directory>` | The installed node forwarded a valid stamped Twist and expired it after 0.2999 s of wall time in an isolated ROS domain. [Raw record](../benchmarks/gazebo/watchdog.json) |
-| CI | [Jazzy smoke workflow](../.github/workflows/verify.yml) | Local verification only. A GitHub Actions run remains pending. |
+| CI | [Jazzy smoke workflow](../.github/workflows/verify.yml) | The results in this audit come from local execution. GitHub Actions reports its runs separately. |
 
 ## Separate engineering audit
 
